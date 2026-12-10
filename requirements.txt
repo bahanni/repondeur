@@ -1,0 +1,8 @@
+soundcard>=0.4.6
+numpy>=2.0
+google-genai>=3.0
+pypdf>=5.0
+soundfile>=0.12
+pillow>=11.0
+openai>=2.0
+pygments>=2.17

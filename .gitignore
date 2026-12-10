@@ -1,0 +1,29 @@
+# --- Environnement et fichiers générés -----------------------------------
+.venv/
+__pycache__/
+*.lnk
+
+# --- Clés et réglages de la machine --------------------------------------
+# .env.example, lui, est publié : c'est le modèle à remplir.
+.env
+settings.json
+vmdesk/settings.json
+vmdesk/backups/
+
+# --- Contenu personnel : ne doit jamais partir sur GitHub ----------------
+# Contexte chargé dans l'application (CV, notes, documents ajoutés).
+contexte.txt
+contexte_sauvegarde.txt
+contexte_image.txt
+
+# Fiches de contexte et d'instructions écrites à la main, collées dans l'app.
+# Aucune n'est lue par le code.
+SYSTEM_INSTRUCTION_*.md
+GEMINI_LIVE_CONTEXT_*.md
+
+# Documents personnels déposés dans le dossier : aucun n'appartient au projet.
+*.docx
+*.pdf
+
+# Enregistrements audio de test (voix réelle).
+record test/

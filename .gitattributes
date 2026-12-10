@@ -1,0 +1,11 @@
+# Fins de ligne : LF dans le dépôt, CRLF dans la copie de travail Windows.
+# Sans cette ligne, chaque machine réécrirait les fichiers et polluerait les diffs.
+* text=auto
+
+# Fichiers binaires : jamais convertis, jamais affichés en diff texte.
+*.png  binary
+*.ico  binary
+*.exe  binary
+*.pdf  binary
+*.docx binary
+*.m4a  binary
